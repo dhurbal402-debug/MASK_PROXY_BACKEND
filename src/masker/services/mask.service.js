@@ -22,7 +22,8 @@ const FIXED_SOURCE = {
   //originalUrl: "https://cdndirector.dailymotion.com/cdn/manifest/video/xbszg1y.m3u8?sec=OSS1wtkbEci628k8WZZGBFGrWF5hUHvfbHBG5PQCrVxi__Qf9g0rCMzdEn6rSxxqbketU3tBOgimF6paYOL_ayZMI7LOkE7tRPCLQ1XGyls",
   //originalUrl: "https://bdix.myflix.nl/nas/Movies/Indian-Hindi/2026/Daayra%20%5B2026%5D/Daayra.2026_1080p_MYFLIX.mp4",
   //originalUrl: "https://ev-h-ph.ypncdn.com/hls/c6251/videos/202605/26/50181245/720P_4000K_50181245.mp4/master.m3u8?validfrom=1796418183&validto=1796425383&hdl=-1&hash=%2BtrUGShT6uz1ZvFnsQHV%2Bvzwgxw%3D",
-  originalUrl: "https://video-nss-b.xhcdn.com/5PHAXYotTuqUihbWEjWhbQ==,1796439600/media=hls4/multi=256x144:144p:,426x240:240p:,854x480:480p:,1280x720:720p.7700b:,1920x1080:1080p.7700b:/030/772/571/_TPL_.av1.mp4.m3u8",
+  //originalUrl: "https://video-nss-b.xhcdn.com/5PHAXYotTuqUihbWEjWhbQ==,1796439600/media=hls4/multi=256x144:144p:,426x240:240p:,854x480:480p:,1280x720:720p.7700b:,1920x1080:1080p.7700b:/030/772/571/_TPL_.av1.mp4.m3u8",
+  originalUrl: "https://video-nss-b.xhcdn.com/h3uHFGDrgDQOjuwydVgDFw==,1796439600/media=hls4/multi=256x144:144p:,426x240:240p:,854x480:480p:,1280x720:720p:,1920x1080:1080p:,3840x2160:2160p.7700b:/030/520/313/_TPL_.av1.mp4.m3u8",
   srcType: "hls"   // "hls" for m3u8, "dFile" for direct mp4/mkv
 };
 
